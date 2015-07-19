@@ -6,6 +6,10 @@ PCIeDuino is an Android clone with a full-sized mini-PCIe card form factor. It i
 
 ![PCIeDuino functional diagram](http://i.imgur.com/At7pJQa.png)
 
+## Bill of Materials
+
+The [bill of materials (BOM) spreadsheet](https://docs.google.com/spreadsheets/d/17eRGNy3vjz6s4wwoQUaSBtP6ZTE8dz40o140uzwum68/edit?usp=sharing) is on Google Drive (no login required).
+
 ## Software
 
 Currently need manual flashing with `avrdude`, as the Arduino IDE on ARM platforms don't seem to work too well. Need to press the reset button x2 (to go into bootloader mode) to flash.
